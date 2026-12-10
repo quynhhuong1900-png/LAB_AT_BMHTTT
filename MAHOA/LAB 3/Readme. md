@@ -1,1 +1,2 @@
-Vo Phan Quynh Huong
+Vo Phan Quynh Huong_11_DH_TTMT_1150070014
+Bài thực hành Lab 3 được triển khai trên hệ điều hành Windows (64-bit) sử dụng môi trường phát triển Apache NetBeans IDE 32 và JDK 17 (bảng mã nguồn UTF-8). Dự án được xây dựng dưới dạng Java with Maven (LAB3_MaHoaKhoaCongKhai, package week_03), kết hợp các thư viện bảo mật chuẩn của Java (java.security, javax.crypto) để thực thi thuật toán RSA và ECC, cùng giao diện Java Swing và thư viện mssql-jdbc để kết nối lưu nhật ký lên Microsoft SQL Server.
