@@ -1,2 +1,12 @@
 Võ Phan Quỳnh Hương_11TTMT_1150070014
-Môi trường thực hành của Lab 6 (An toàn mạng và giám sát hệ thống) được thiết lập trên hệ điều hành Windows 10/11, sử dụng một máy tính duy nhất đóng vai trò cả máy khách và máy chủ cục bộ (127.0.0.1). Quá trình lập trình được thực hiện trên Visual Studio Code (đã cài đặt tiện ích Python của Microsoft) với phiên bản Python 3.12.10 chạy trong môi trường ảo .venv đặt tại thư mục D:\Lab06_SV\Lab06_SV\Lab06. Hệ thống đã cài đặt đầy đủ bốn thư viện cần thiết từ tệp requirements.txt, bao gồm scapy (2.8.0) để xử lý gói tin ARP, TCP, ICMP và tệp PCAP; requests (2.34.2) để tra cứu hãng MAC tùy chọn; psutil (7.2.2) để giám sát tài nguyên CPU, RAM, ổ đĩa, mạng và tiến trình; cùng python-telegram-bot (22.8) để giao tiếp với Telegram Bot. Ngoài ra, máy cũng đã được cài đặt driver Npcap phục vụ các bài bắt gói (Bài 02, 03 và 05), nhận diện chính xác card mạng ảo Loopback Pseudo-Interface 1 và sử dụng kết nối mạng Wi-Fi với địa chỉ IP máy là 172.20.10.3 cùng Default Gateway là 172.20.10.1.
+Hệ điều hành: Windows 10/11 (một máy làm cả máy khách và máy chủ cục bộ 127.0.0.1)
+Công cụ lập trình: Visual Studio Code (cài tiện ích Python của Microsoft)
+Ngôn ngữ & Môi trường ảo: Python 3.12 (máy bạn đang dùng Python 3.12.10 trong môi trường ảo .venv tại D:\Lab06_SV\Lab06_SV\Lab06)
+Thư viện Python (từ requirements.txt):
+scapy (2.8.0): xử lý gói tin ARP, TCP, ICMP và đọc/ghi tệp PCAP
+requests (2.34.2): tra cứu hãng MAC (tùy chọn)
+psutil (7.2.2): giám sát CPU, RAM, ổ đĩa, mạng và tiến trình
+python-telegram-bot (22.8): đọc cập nhật và gửi bản tin Telegram
+Driver & Giao diện mạng:
+Npcap (bắt buộc cho các bài bắt gói: Bài 02, 03 và 05)
+Card Loopback: Loopback Pseudo-Interface 1
